@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drift Cockpit — 3D Drift</title>
+  </head>
+  <body>
+    <div id="game"></div>
+    <div class="hud">
+      <div class="topline"><div class="brand">NIGHT<span>DRIFT</span></div><div class="status">● FREE DRIVE</div></div>
+      <div class="telemetry">
+        <div class="speed"><strong id="speed">000</strong><span>KM/H</span></div>
+        <div class="gear"><small>GEAR</small><b id="gear">1</b></div>
+        <div class="drift"><small>DRIFT SCORE</small><b id="score">000000</b></div>
+      </div>
+      <div class="help"><b>W / ↑</b> газ　 <b>S / ↓</b> тормоз　 <b>A D / ← →</b> руль　 <b>SPACE</b> ручник　 <b>R</b> сброс</div>
+      <div class="message" id="message">ЗАВЕДИ МОТОР — НАЖМИ W</div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
