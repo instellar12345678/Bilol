@@ -1,2 +1,1 @@
-# Bilol
-Game Developer
+bilol
